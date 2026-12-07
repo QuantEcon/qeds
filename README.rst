@@ -1,6 +1,8 @@
 qeds
 ====
 
+**This repository is archived and no longer maintained.** qeds was written to support the QuantEcon Data Science lectures, which no longer use it. Its last release, 0.7.0 (October 2020), stays on PyPI, so ``pip install qeds`` still works, but it will receive no fixes.
+
 This package provides a simplified interface to datasets that we use
 frequently.
 
