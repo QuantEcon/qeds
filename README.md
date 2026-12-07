@@ -45,7 +45,7 @@ qeds.data.config.describe_options()
 ```
 
 To set a configuration use
-`valourm.data.options[section.option] = value`.
+`qeds.data.options["section.option"] = value`.
 
 For example, to set the configuration option for the BLS api_key I would
 call:
